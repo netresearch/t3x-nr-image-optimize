@@ -121,7 +121,7 @@ composer.json    → Composer metadata (authoritative version + PHP/TYPO3 constr
 - Use `secrets: inherit` in reusable workflows — pass each secret explicitly (supply-chain guard).
 - Edit installed skill/plugin cache paths (`~/.claude/skills/`, `~/.claude/plugins/cache/`, `**/.bare/**`) — edit the source worktree.
 - Push directly to `main` or `TYPO3_12` — always via PR.
-- Merge a PR before all review threads are resolved and CI is fully green (including annotations — check via `gh api repos/netresearch/t3x-nr-image-optimize/commits/<SHA>/check-runs`).
+- Merge a PR before all review threads are resolved and CI is fully green (including annotations — check via `gh api repos/lufox-digital/t3x-nr-image-optimize/commits/<SHA>/check-runs`).
 - Squash commits during merge — use merge commits to preserve signed-commit chain.
 - Bump `ext_emconf.php` / `Documentation/guides.xml` outside a release PR — those versions change only as part of the release PR (see "Release process"), never in a feature PR.
 - Re-point a tag that already exists. Delete-and-re-push burns the version: Packagist pins a stable version to the reference it first saw and blocks the change ([immutable versions](https://blog.packagist.com/immutable-versions-on-packagist/)), so the package keeps serving the old commit. Recovery is the next patch version, never a retag.

@@ -51,7 +51,7 @@ No `actions/` local composite actions. All reusable logic lives in `netresearch/
 
 <!-- AGENTS-GENERATED:START code-style -->
 ## Workflow conventions (this repo)
-- **Caller workflows reference reusables by tag**, e.g. `uses: netresearch/typo3-ci-workflows/.github/workflows/ci.yml@main`. The reusable repo is the place where actions are SHA-pinned; consumers don't re-pin.
+- **Caller workflows reference reusables by tag**, e.g. `uses: lufox-digital/typo3-ci-workflows/.github/workflows/ci.yml@main`. The reusable repo is the place where actions are SHA-pinned; consumers don't re-pin.
 - **No local reusables**: don't create `.github/workflows/reusable-*.yml` here. New shared logic goes upstream in `netresearch/typo3-ci-workflows` as a PR.
 - **Minimal permissions**: each `permissions:` block lists only what the job needs; never `write-all`.
 - **Never `secrets: inherit`**: pass each secret explicitly into the reusable workflow call. Supply-chain hygiene — limits blast radius if any action in the chain is compromised.
@@ -87,7 +87,7 @@ permissions:
 
 jobs:
   ci:
-    uses: netresearch/typo3-ci-workflows/.github/workflows/ci.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/ci.yml@main
     permissions:
       contents: read
     with:
