@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Contributing
 
 Thank you for considering a contribution to **nr_image_optimize**.
@@ -68,8 +68,8 @@ composer ci:test
 
 ## Reporting Issues
 
-- Use the [bug report template](https://github.com/netresearch/t3x-nr-image-optimize/issues/new?template=bug_report.md) for bugs.
-- Use the [feature request template](https://github.com/netresearch/t3x-nr-image-optimize/issues/new?template=feature_request.md) for enhancements.
+- Use the [bug report template](https://github.com/lufox-digital/t3x-nr-image-optimize/issues/new?template=bug_report.md) for bugs.
+- Use the [feature request template](https://github.com/lufox-digital/t3x-nr-image-optimize/issues/new?template=feature_request.md) for enhancements.
 
 ## Security
 
@@ -81,19 +81,19 @@ the code and tests behind each claim.
 
 ## Governance and policies
 
-This extension follows the organisation-wide Netresearch policies:
+This extension follows the organisation-wide Lufox policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md):
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md):
   ownership, roles, how decisions are made and conflicts resolved.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md):
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md):
   planned and excluded work for the next twelve months.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings):
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings):
   which vulnerability, licence and static-analysis findings must be fixed,
   by when, and how exceptions are recorded.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management):
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management):
   where CI and release credentials are stored, who may use them, how
   committed secrets are detected, and when secrets are rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md):
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md):
   the people and teams with administrative or write access to this
   repository.
 
@@ -103,7 +103,7 @@ Checks that run on every pull request in this repository:
   an installed package) and Opengrep SAST, both through
   `typo3-ci-workflows`' `security.yml` (which Opengrep findings block a
   pull request is set by the organisation's
-  [static analysis rule](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast));
+  [static analysis rule](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast));
   Dependency Review (fails on newly added dependencies with a vulnerability
   of severity high or higher); PHP License Audit (`license-check.yml`, fails
   when a Composer dependency declares `SSPL`, `BSL` or `BUSL`, or an `SSPL-`
@@ -116,7 +116,7 @@ Checks that run on every pull request in this repository:
   `All security checks` job fails unless every one of these jobs succeeded
   or was skipped.
 - `.github/workflows/check-template-drift.yml`: compares the files of the
-  organisation's `typo3-extension` template in `netresearch/.github` with
+  organisation's `typo3-extension` template in `lufox-digital/.github` with
   this repository's copies and fails when one is missing or behaves
   differently (YAML files are compared as parsed documents, so a
   difference only in comments, key order or whitespace is reported as a

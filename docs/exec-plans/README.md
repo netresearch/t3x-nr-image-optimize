@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Execution plans
 
 Working directory for multi-step agent execution plans (design docs, migration plans, task breakdowns) that are too large for a PR description.

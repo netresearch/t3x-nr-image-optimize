@@ -1,12 +1,12 @@
 .. SPDX-License-Identifier: GPL-3.0-or-later
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
-..  |release| image:: https://img.shields.io/github/v/release/netresearch/t3x-nr-image-optimize?sort=semver
-    :target: https://github.com/netresearch/t3x-nr-image-optimize/releases/latest
-..  |license| image:: https://img.shields.io/github/license/netresearch/t3x-nr-image-optimize
-    :target: https://github.com/netresearch/t3x-nr-image-optimize/blob/main/LICENSE
-..  |ci| image:: https://github.com/netresearch/t3x-nr-image-optimize/actions/workflows/ci.yml/badge.svg
-    :target: https://github.com/netresearch/t3x-nr-image-optimize/actions/workflows/ci.yml
+..  |release| image:: https://img.shields.io/github/v/release/lufox-digital/t3x-nr-image-optimize?sort=semver
+    :target: https://github.com/lufox-digital/t3x-nr-image-optimize/releases/latest
+..  |license| image:: https://img.shields.io/github/license/lufox-digital/t3x-nr-image-optimize
+    :target: https://github.com/lufox-digital/t3x-nr-image-optimize/blob/main/LICENSE
+..  |ci| image:: https://github.com/lufox-digital/t3x-nr-image-optimize/actions/workflows/ci.yml/badge.svg
+    :target: https://github.com/lufox-digital/t3x-nr-image-optimize/actions/workflows/ci.yml
 ..  |codecov| image:: https://codecov.io/gh/netresearch/t3x-nr-image-optimize/branch/main/graph/badge.svg
     :target: https://app.codecov.io/gh/netresearch/t3x-nr-image-optimize
 ..  |php| image:: https://img.shields.io/badge/PHP-8.2%20|%208.3%20|%208.4%20|%208.5%20|%208.6-blue.svg
@@ -424,10 +424,10 @@ Support
 
 For issues and feature requests, please use the
 `GitHub issue tracker
-<https://github.com/netresearch/t3x-nr-image-optimize/issues>`_.
+<https://github.com/lufox-digital/t3x-nr-image-optimize/issues>`_.
 
 Credits
 =======
 
 Developed by
-`Netresearch DTT GmbH <https://www.netresearch.de/>`_.
+`Lufox Digital GmbH <https://www.lufox.de/>`_.

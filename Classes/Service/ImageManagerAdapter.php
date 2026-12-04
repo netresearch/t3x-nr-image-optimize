@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-image-optimize.
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -34,7 +34,7 @@ use function sprintf;
  * rest of the codebase to depend on {@see ImageReaderInterface} without
  * any version-conditional logic.
  *
- * @author  Sebastian Mendel <sebastian.mendel@netresearch.de>
+ * @author  Sebastian Mendel <sebastian.mendel@lufox.de>
  * @license GPL-3.0-or-later https://www.gnu.org/licenses/gpl-3.0.html
  */
 final readonly class ImageManagerAdapter implements ImageReaderInterface

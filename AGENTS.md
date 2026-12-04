@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- FOR AI AGENTS - Human readability is a side effect, not a goal -->
 <!-- Managed by agent: keep sections and order; edit content, not structure -->
 <!-- Last updated: 2026-08-19 | Last verified: 2026-08-19 -->
@@ -134,7 +134,7 @@ composer.json    → Composer metadata (authoritative version + PHP/TYPO3 constr
 <!-- AGENTS-GENERATED:START codebase-state -->
 - No `@deprecated` markers in `Classes/` as of this verification.
 - Architecture enforcement: `phpat` via `Tests/Architecture/ArchitectureTest` (wired in `Build/phpstan.neon`); rules mirrored in `docs/ARCHITECTURE.md`.
-- PHPStan: level 10, empty baseline (enforced clean). `Build/phpstan.neon` documents path-scoped ergebnis rule suppressions per [PR #99](https://github.com/netresearch/t3x-nr-image-optimize/pull/99) / [#100](https://github.com/netresearch/t3x-nr-image-optimize/pull/100).
+- PHPStan: level 10, empty baseline (enforced clean). `Build/phpstan.neon` documents path-scoped ergebnis rule suppressions per [PR #99](https://github.com/lufox-digital/t3x-nr-image-optimize/pull/99) / [#100](https://github.com/lufox-digital/t3x-nr-image-optimize/pull/100).
 - Implementation conventions (architecture/security/performance) live in `Classes/AGENTS.md`; test conventions in `Tests/AGENTS.md`.
 <!-- AGENTS-GENERATED:END codebase-state -->
 
