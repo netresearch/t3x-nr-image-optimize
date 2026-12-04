@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-image-optimize.
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -44,7 +44,7 @@ use function version_compare;
 /**
  * Service to collect and check system requirements for the image optimization extension.
  *
- * @author Sebastian Koschel <sebastian.koschel@netresearch.de>
+ * @author Sebastian Koschel <sebastian.koschel@lufox.de>
  */
 final class SystemRequirementsService
 {

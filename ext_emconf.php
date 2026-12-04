@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-image-optimize.
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -14,9 +14,9 @@ $EM_CONF['nr_image_optimize'] = [
     'title' => 'Image Optimization',
     'description' => 'On-demand image optimization with processed delivery, WebP and AVIF variants, and responsive srcset ViewHelpers.',
     'category'       => 'fe',
-    'author'         => 'Team der Netresearch DTT GmbH',
+    'author'         => 'Team der Lufox Digital GmbH',
     'author_email'   => '',
-    'author_company' => 'Netresearch DTT GmbH',
+    'author_company' => 'Lufox Digital GmbH',
     'state'          => 'stable',
     'version'        => '2.6.1',
     'constraints'    => [

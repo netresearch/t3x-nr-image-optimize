@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-image-optimize.
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -23,7 +23,7 @@ use Psr\Http\Message\ServerRequestInterface;
  * Implementations receive the incoming request, generate the requested image
  * variant (or serve it from cache), and return a PSR-7 response.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license GPL-3.0-or-later https://www.gnu.org/licenses/gpl-3.0.html
  */
 interface ProcessorInterface

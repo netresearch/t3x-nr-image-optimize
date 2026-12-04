@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-image-optimize.
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -83,8 +83,8 @@ use function usleep;
  * Concurrency safety is ensured via TYPO3's locking API to avoid duplicate work
  * when multiple requests for the same image arrive simultaneously.
  *
- * @author  Axel Seemann <axel.seemann@netresearch.de>
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Axel Seemann <axel.seemann@lufox.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license GPL-3.0-or-later https://www.gnu.org/licenses/gpl-3.0.html
  */
 final class Processor implements LoggerAwareInterface, ProcessorInterface

@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-image-optimize.
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -29,7 +29,7 @@ use function extension_loaded;
  * falls back to the GD driver when ext-gd is available, and throws a
  * RuntimeException if neither extension is present.
  *
- * @author  Sebastian Mendel <sebastian.mendel@netresearch.de>
+ * @author  Sebastian Mendel <sebastian.mendel@lufox.de>
  * @license GPL-3.0-or-later https://www.gnu.org/licenses/gpl-3.0.html
  */
 final class ImageManagerFactory

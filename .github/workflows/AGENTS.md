@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections and order; edit content, not structure. Last updated: 2026-08-19 -->
 
 # AGENTS.md — workflows
@@ -15,7 +15,7 @@ GitHub Actions workflows and CI/CD automation
 |------|---------|
 | `ci.yml` | Matrix CI: lint / phpstan / unit / functional / acceptance (SQLite) across PHP 8.2–8.6 × TYPO3 ^13.4 / ^14.3. Thin caller of the reusable `netresearch/typo3-ci-workflows/.github/workflows/ci.yml@main`. Per-extension matrix = intentional drift. |
 | `checks.yml` | Security + quality jobs (security, betterleaks, zizmor, fuzz, license-check, CodeQL, scorecard, dependency-review, pr-quality) funnelled into one `gate` job named `All security checks`. **Byte-identical and drift-enforced across every typo3-extension** — change it via the template, not here. Any job added must also be added to `gate.needs`. |
-| `check-template-drift.yml` | Enforces `checks.yml` template parity (`netresearch/.github` reusable, `template: typo3-extension`). |
+| `check-template-drift.yml` | Enforces `checks.yml` template parity (`lufox-digital/.github` reusable, `template: typo3-extension`). |
 | `release.yml` | Thin caller of `netresearch/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml@main`. Fires on signed `v*` tag push. Creates GH Release + TER upload + docs.typo3.org publish. |
 | `republish.yml` | Manual `workflow_dispatch` with `target: all | ter | docs | packagist`. Use to re-trigger one publishing channel without cutting a new release. |
 | `auto-merge-deps.yml` | Auto-merge green Renovate/Dependabot PRs. |
@@ -125,7 +125,7 @@ The reusable workflow handles matrix expansion, action pinning, and PHPStan/PHPU
 <!-- AGENTS-GENERATED:START examples -->
 ## Examples
 - This repo's `ci.yml`, `release.yml`, `republish.yml` are the canonical thin-caller examples.
-- Reusable workflow source: https://github.com/netresearch/typo3-ci-workflows/.github/workflows/
+- Reusable workflow source: https://github.com/lufox-digital/typo3-ci-workflows/.github/workflows/
 <!-- AGENTS-GENERATED:END examples -->
 
 <!-- AGENTS-GENERATED:START help -->

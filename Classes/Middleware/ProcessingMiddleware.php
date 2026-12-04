@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-image-optimize.
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -30,7 +30,7 @@ use function str_starts_with;
  * image processing and returns the generated response. Otherwise, the request is
  * passed to the next handler in the stack.
  *
- * @author  Axel Seemann <axel.seemann@netresearch.de>
+ * @author  Axel Seemann <axel.seemann@lufox.de>
  * @license GPL-3.0-or-later https://www.gnu.org/licenses/gpl-3.0.html
  */
 final readonly class ProcessingMiddleware implements MiddlewareInterface
