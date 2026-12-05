@@ -29,7 +29,7 @@ TYPO3 extension documentation (RST format for docs.typo3.org). **Use the `typo3-
 <!-- AGENTS-GENERATED:START setup -->
 ## Prerequisites
 - Rendering needs only Docker (image `ghcr.io/typo3-documentation/render-guides`); no local PHP/Sphinx toolchain.
-- `Documentation/CLAUDE.md` is a **regular file, not a symlink** — the TYPO3 docs renderer (Flysystem) aborts on symlinks inside `Documentation/`. Keep it that way.
+- No symlinks inside `Documentation/` — the TYPO3 docs renderer (Flysystem) aborts on them.
 <!-- AGENTS-GENERATED:END setup -->
 
 <!-- AGENTS-GENERATED:START golden-samples -->
