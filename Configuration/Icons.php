@@ -17,8 +17,8 @@ use TYPO3\CMS\Core\Information\Typo3Version;
 
 /*
  * TYPO3 v14 ships a redesigned backend with light/dark mode: use the flat
- * icon (currentColor + teal accent) that adapts to the active color scheme.
- * v13 uses the colored (teal tile) legacy variant that matches the classic
+ * icon (currentColor + Lufox blue accent) that adapts to the active color scheme.
+ * v13 uses the colored (blue tile) legacy variant that matches the classic
  * module menu.
  */
 $suffix = (new Typo3Version())->getMajorVersion() >= 14 ? '.svg' : '.legacy.svg';
